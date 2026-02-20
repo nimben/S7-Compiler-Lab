@@ -1,0 +1,6 @@
+int main () {
+int number , x=1 ;
+float y = 3.4+4.2 ;
+int a = 7 - 5 ;
+return number ;
+}
